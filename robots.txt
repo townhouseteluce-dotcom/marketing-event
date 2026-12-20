@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://townhouseteluce-dotcom.github.io/marketing-event/sitemap.xml
