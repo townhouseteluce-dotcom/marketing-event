@@ -1,0 +1,19 @@
+# 텔루체26
+
+> 분양 현장 온라인 마케팅 대행의 채널 전략·패키지·운영 사례를 정리합니다.
+
+- 공식 사이트: https://townhouseteluce-dotcom.github.io/marketing-event/
+- 최근 갱신: 2026-12-22
+
+## 블로그·소식 (/marketing-event/blog/)
+
+- [블로그·소식](https://townhouseteluce-dotcom.github.io/marketing-event/blog/): 분양 현장 온라인 마케팅 대행의 채널 전략·패키지·운영 사례를 정리합니다.
+- [블로그 태그 전체](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tags/): 주제별 태그 허브
+- [분양 현장 온라인 마케팅 대행 총정리 — 쇼츠 하루 6편·클립·스레드·패키지 2종](https://townhouseteluce-dotcom.github.io/marketing-event/blog/teluce26-presale-online-marketing-guide-2026/): 텔루체26(TELUCE26) 분양 현장 온라인 마케팅 대행을 정리했습니다. 유튜브 쇼츠 하루 6편 다채널 분산(15개 계정 풀), 네이버 클립 연동, 스레드, 네이버 블로그 주 1회, 의뢰처 대표번호 직통 연결. 실속형 월 50만 원·집중형 월 60만 원 패키지와 별도 실비·옵션, 실제 운영 사례, 잔여 1~2구좌 상담 정보까지 확인했습니다.
+- [분양 온라인 마케팅 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/presale-online-marketing/): 분양 현장 온라인 마케팅 대행의 채널 운영·콘텐츠 제작·업로드 범위를 정리한 블로그 글입니다.
+- [유튜브 쇼츠 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/youtube-shorts/): 유튜브 쇼츠 하루 6편 다채널 분산(15개 계정 풀) 운영 방식을 정리한 블로그 글입니다.
+- [네이버 클립 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/naver-clip/): 네이버 클립 연동 업로드와 블로그·스마트플레이스 연계 운영을 정리한 블로그 글입니다.
+- [스레드 마케팅 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/threads-marketing/): 스레드 발행과 현장 맞춤형 기획·타깃 노출을 정리한 블로그 글입니다.
+- [분양대행사 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/presale-agency/): 시행사·분양대행사·현장 본부장을 위한 온라인 마케팅 대행 패키지를 정리한 블로그 글입니다.
+- [텔루체26 태그 글](https://townhouseteluce-dotcom.github.io/marketing-event/blog/tag/teluce26/): 텔루체26(TELUCE26) B2B 분양 온라인 마케팅 대행 서비스와 운영 사례를 정리한 블로그 글입니다.
+
